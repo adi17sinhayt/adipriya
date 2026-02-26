@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Pyari ❤️</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#ff6f9f,#ff3c78);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* Floating hearts */
+.heart{
+  position:fixed;
+  font-size:18px;
+  pointer-events:none;
+  animation:floatUp 6s linear forwards;
+}
+@keyframes floatUp{
+  0%{transform:translateY(0);opacity:1;}
+  100%{transform:translateY(-150px);opacity:0;}
+}
+
+.hidden{display:none;}
+
+input{
+  padding:12px;
+  border:none;
+  border-radius:25px;
+  width:70%;
+  margin-top:15px;
+  text-align:center;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  color:#ff3c78;
+  margin-top:20px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.section{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:60px;
+  padding:100px 12%;
+  flex-wrap:wrap;
+}
+
+.reverse{ flex-direction:row-reverse; }
+
+.section video{
+  max-width:340px;
+  width:100%;
+  border-radius:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.35);
+}
+
+.section img{
+  max-width:250px;
+  width:100%;
+  border-radius:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.35);
+}
+
+.text{
+  max-width:500px;
+  font-size:18px;
+  line-height:1.7;
+  padding:30px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(10px);
+  box-shadow:0 0 20px rgba(255,255,255,0.3);
+  animation:floatBox 4s ease-in-out infinite alternate;
+}
+
+@keyframes floatBox{
+  from{transform:translateY(0);}
+  to{transform:translateY(-10px);}
+}
+
+/* Red Love Box */
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+.love-box{
+  display:inline-block;
+  background:#ff1e4d;
+  padding:15px 35px;
+  border-radius:15px;
+  font-size:22px;
+  font-weight:bold;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  animation:pulse 2s infinite;
+  margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="O_Bekhabar.webm" type="audio/webm">
+</audio>
+
+<script>
+// continuous floating hearts
+setInterval(()=>{
+  createHeart(Math.random()*window.innerWidth, window.innerHeight);
+},700);
+
+function createHeart(x,y){
+  let heart=document.createElement("div");
+  heart.className="heart";
+  heart.innerHTML="💖";
+  heart.style.left=x+"px";
+  heart.style.top=y+"px";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),6000);
+}
+</script>
+
+<!-- PASSWORD -->
+<div id="login" style="text-align:center;margin-top:150px;">
+  <h2>My Pyari ❤️</h2>
+  <p>11 Months. Countless Memories.</p>
+  <input type="password" id="pass" placeholder="Enter Our Special Date">
+  <br>
+  <button onclick="unlock()">Unlock 💌</button>
+  <p id="error"></p>
+</div>
+
+<div id="main" class="hidden">
+
+<!-- HEADING -->
+<div style="text-align:center; margin-top:60px;">
+  <h1 style="font-size:36px;">11th Month — Infinite To Go ❤️</h1>
+  <div class="love-box">
+    Aditya ❤️ Priyanka
+  </div>
+</div>
+
+<!-- 1 -->
+<div class="section">
+  <video autoplay muted loop playsinline src="1.mp4"></video>
+  <div class="text">
+    From the first moment, something felt different… something felt right.
+  </div>
+</div>
+
+<!-- 2 + 3 -->
+<div class="section reverse">
+  <video autoplay muted loop playsinline src="2.mp4"></video>
+  <video autoplay muted loop playsinline src="3.mp4"></video>
+  <div class="text">
+    You brought color into my life and turned ordinary days into beautiful memories.
+  </div>
+</div>
+
+<!-- 4 + 5 -->
+<div class="section">
+  <video autoplay muted loop playsinline src="4.mp4"></video>
+  <video autoplay muted loop playsinline src="5.mp4"></video>
+  <div class="text">
+    With you, laughter feels louder and love feels deeper.
+  </div>
+</div>
+
+<!-- 6 + 7 (TEXT SIDE PROPER) -->
+<div class="section reverse">
+  <video autoplay muted loop playsinline src="6.mp4"></video>
+  <video autoplay muted loop playsinline src="7.mp4"></video>
+  <div class="text">
+    Thank you for trusting me, supporting me,
+    and choosing me every single day.
+    With you, everything feels complete. ❤️
+  </div>
+</div>
+
+<!-- 8 -->
+<div class="section">
+  <video autoplay muted loop playsinline src="8.mp4"></video>
+  <div class="text">
+    No matter what happens in life, I promise to stand beside you.
+  </div>
+</div>
+
+<!-- OLD VIDEO 1 -->
+<div class="section reverse">
+  <video autoplay muted loop playsinline src="WhatsApp Video 2026-02-26 at 11.40.34 PM.mp4"></video>
+  <div class="text">
+    Every memory with you is my favorite memory.
+  </div>
+</div>
+
+<!-- OLD VIDEO 2 -->
+<div class="section">
+  <video autoplay muted loop playsinline src="WhatsApp Video 2026-02-26 at 11.44.09 PM.mp4"></video>
+  <div class="text">
+    Love you forever. Ready to do every effort for you. ❤️
+  </div>
+</div>
+
+<!-- FINAL PHOTOS -->
+<div class="section reverse">
+  <img src="9.jpeg">
+  <img src="10.jpeg" style="max-width:200px;">
+  <div class="text">
+    With you, every moment feels special.
+    Your smile is my peace and your happiness is my priority.
+    I choose you today, tomorrow and forever. ❤️
+  </div>
+</div>
+
+</div>
+
+<script>
+function unlock(){
+  if(document.getElementById("pass").value==="30032025"){
+    document.getElementById("login").classList.add("hidden");
+    document.getElementById("main").classList.remove("hidden");
+    document.getElementById("bgMusic").play();
+  } else {
+    document.getElementById("error").innerHTML="Wrong date 😢";
+  }
+}
+</script>
+
+</body>
+</html>
